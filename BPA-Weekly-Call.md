@@ -8,3 +8,7 @@ Every Tuesday at 16:00 CET (14:00 UTC)
 - Proof templates
 - Tag a (verified) connection / Rules engine - Input needed here
 - Endorser support
+
+2021-06-22 Topics:
+
+tbd
