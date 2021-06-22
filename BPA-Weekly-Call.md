@@ -4,7 +4,10 @@ Every Tuesday at 16:00 CET (14:00 UTC)
 
 **2021-06-22 Topics:**
 
-tbd
+Ongoing Work:
+- Manually Tag a connection
+- Proof templates, redesign partner page
+- Simple Rules and Actions to automatically tag a connection
 
 **2021-06-15 Topics:**
 
