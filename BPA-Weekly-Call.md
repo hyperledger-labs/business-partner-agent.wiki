@@ -2,6 +2,17 @@ Every Tuesday at 16:00 CET (14:00 UTC)
 
 [Teams Link](https://teams.microsoft.com/l/meetup-join/19:meeting_NTAyYTY1ZjktMzJlYS00ZThlLWE1NGItODBhMDRhNmExYmM2@thread.v2/0?context={"Tid":"0ae51e19-07c8-4e4b-bb6d-648ee58410f4","Oid":"22acfef8-21f4-4555-a7a7-5db725a9f554"})
 
+**2021-06-29 Topics:**
+
+- aca-py 0.7 pre release and native resolver usage
+- Proof templates
+
+Planned work:
+
+- Initialise trust
+- Endorser support
+- Automatically tag a connection
+
 **2021-06-22 Topics:**
 
 Ongoing Work:
