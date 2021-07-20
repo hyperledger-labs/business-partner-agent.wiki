@@ -5,7 +5,11 @@ Every Tuesday at 16:00 CET (14:00 UTC)
 **2021-07-20 Topics:**
 
 - License checks
-- Notification handling, current (broken) state and planned work in #547
+- Notification handling, current (broken) state and planned work in #547. We will write down some specs, events that we will always display, and tasks that we only show if the --auto flags are turned off.
+- Basic Massage. There might be an issue in aca-py that the message is stored with the connection (not the case anymore). Maybe there is the need to switch chat protocols (will be done after September).
+- Endorser functionality
+- Tutorial Videos for new developers, YouTube channel.
+- Partner Details Page UX
 
 **2021-06-29 Topics:**
 
