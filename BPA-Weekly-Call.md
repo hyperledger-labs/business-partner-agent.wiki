@@ -2,6 +2,16 @@ Every Tuesday at 16:00 CET (14:00 UTC)
 
 [Teams Link](https://teams.microsoft.com/l/meetup-join/19:meeting_NTAyYTY1ZjktMzJlYS00ZThlLWE1NGItODBhMDRhNmExYmM2@thread.v2/0?context={"Tid":"0ae51e19-07c8-4e4b-bb6d-648ee58410f4","Oid":"22acfef8-21f4-4555-a7a7-5db725a9f554"})
 
+**2021-08-10 Topics:**
+
+- Open PR's
+- Switch to compose profiles to reduce the amount of compose files
+- Need to move to json-ld credentials
+- Dashboard design - create a GitHub issue to discuss this further
+- User tutorials in the UI
+- Multi Tenancy
+- Whats in the September demo
+
 **2021-08-03 Topics:**
 
 - Discussion on first iteration of the Proof Templates. Add hoc templates. Filter templates. How to abbreviate attribute groups in the list.
